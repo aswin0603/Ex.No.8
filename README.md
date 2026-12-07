@@ -99,6 +99,7 @@ If there are mismatches, adjust the prompt (lighting, color, or composition) and
 ## Example 1: Image Reproduction
 
 ### Reference Image 1
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/6f412475-1738-4d30-9a7d-42b7c2c9e680" />
 
 ### Observations
 
@@ -142,6 +143,7 @@ The generated image closely matched the original. Minor lighting adjustments imp
 ## Example 2: Image Reproduction
 
 ### Reference Image 2
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ca67ff42-ecc3-4cfb-bf9a-0c6e1937cf2a" />
 
 ### Observations
 
