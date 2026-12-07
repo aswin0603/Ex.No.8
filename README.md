@@ -1,6 +1,6 @@
 # Experiment 8: Reproducing an Image Using Prompts for Image Generation
 
-## Date:
+## Date: 02-12-2026
 
 ## Register Number: 212224110007
 
